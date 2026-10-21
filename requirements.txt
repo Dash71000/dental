@@ -1,0 +1,19 @@
+# Dental caries detection — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core ML / detection
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Image processing
+opencv-python>=4.8.0
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Config
+pyyaml>=6.0
+
+# Web UI
+streamlit>=1.40.0
+gradio>=4.0.0  # Legacy; replaced by Streamlit

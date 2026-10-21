@@ -1,0 +1,32 @@
+# YOLOv8 Dental Caries Training Configuration
+# Adjust paths and hyperparameters as needed
+
+# Dataset
+data_yaml: "C:\\Users\\piyus\\Downloads\\文档\\Dental caries.v6i.yolov8\\data.yaml"
+dataset_root: "C:\\Users\\piyus\\Downloads\\文档\\Dental caries.v6i.yolov8"
+
+# Model
+model: "yolov8n.pt"  # YOLOv8 Nano
+
+# Training
+epochs: 10            # 10 for solid baseline; change to 50+ for production
+batch: 8              # Reduce to 4 if CUDA OOM
+imgsz: 640
+device: ""            # Leave empty for auto-detect (CUDA if available, else CPU)
+
+# Run naming
+run_prefix: "pilot"   # Change to 'full' for full training runs
+
+# Output
+project: "runs/detect"
+
+# Augmentation (defaults are fine for pilot)
+# hsv_h: 0.015
+# hsv_s: 0.7
+# hsv_v: 0.4
+# degrees: 0.0
+# translate: 0.1
+# scale: 0.5
+# flipud: 0.0
+# fliplr: 0.5
+# mosaic: 1.0
